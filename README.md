@@ -56,7 +56,8 @@ This project analyzes loan applicant data to identify credit risk and predict lo
 - Predicted loan default probability
 - Generated risk classification categories
 
-## Author
+## Authors
 
-Kalyani Anil Rajwadkar
-Shakti Pratap Singh
+-Kalyani Anil Rajwadkar
+-Shakti Pratap Singh
+---
